@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "gac-public-rag/v1",
+  "packageName": "trans-medical-public-rag",
+  "generatedAt": "2026-06-27T08:54:07.195Z",
+  "sourceLabel": "lgbtdata medical_info/topics",
+  "documentCount": 53,
+  "chunkCount": 843,
+  "files": {
+    "manifest": "manifest.json",
+    "documents": "documents.jsonl",
+    "chunks": "chunks.jsonl"
+  },
+  "safety": {
+    "intendedUse": "General-information retrieval for transgender health education and navigation.",
+    "medicalLimitations": [
+      "Not for diagnosis, prescriptions, hormone dose changes, lab interpretation, or postoperative safety judgments.",
+      "Personal medical questions require clinician confirmation.",
+      "Generated answers must cite retrieved sources and preserve uncertainty."
+    ],
+    "piiPolicy": "The public RAG package must not contain real patient identifiers, EMR text, contact details, or surgical images."
+  }
+}

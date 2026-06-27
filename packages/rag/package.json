@@ -1,0 +1,37 @@
+{
+  "name": "@gac-center-ai/rag",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./lgbtdata": {
+      "types": "./src/lgbtdata.ts",
+      "default": "./src/lgbtdata.ts"
+    },
+    "./mcp-server": {
+      "types": "./src/mcp-server.ts",
+      "default": "./src/mcp-server.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "export:lgbtdata": "pnpm build && node dist/cli/lgbtdata-export.js",
+    "mcp:lgbtdata": "pnpm build && node dist/cli/mcp-server.js",
+    "smoke:lgbtdata": "pnpm build && node dist/cli/lgbtdata-smoke.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@gac-center-ai/shared": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.0"
+  }
+}
