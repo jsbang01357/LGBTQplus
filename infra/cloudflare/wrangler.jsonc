@@ -1,0 +1,28 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "gac-center-ai-lgbtqplus-online",
+  "main": "./lgbtqplus-online-worker.mjs",
+  "compatibility_date": "2026-06-27",
+  "workers_dev": false,
+  "assets": {
+    "directory": "./assets",
+    "binding": "ASSETS"
+  },
+  "routes": [
+    {
+      "pattern": "lgbtqplus.online",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.lgbtqplus.online",
+      "custom_domain": true
+    },
+    {
+      "pattern": "rag.lgbtqplus.online/*",
+      "zone_name": "lgbtqplus.online"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

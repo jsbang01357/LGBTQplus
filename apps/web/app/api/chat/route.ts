@@ -4,7 +4,7 @@ import {
   generateSafeAnswer,
   retrieveRelevantContext
 } from "@gac-center-ai/rag";
-import { defaultLgbtdataRoot, loadLgbtdataTopicDocuments } from "@gac-center-ai/rag/lgbtdata";
+import { loadLgbtdataTopicDocuments } from "@gac-center-ai/rag/lgbtdata";
 import { NextResponse } from "next/server";
 
 export const runtime = "nodejs";
@@ -61,9 +61,7 @@ function getKnowledgeChunks() {
     return cachedChunks;
   }
 
-  const rootPath = process.env.LGBTDATA_ROOT ?? defaultLgbtdataRoot;
   const { documents } = loadLgbtdataTopicDocuments({
-    rootPath,
     approvedForDemo: false
   });
 

@@ -18,11 +18,11 @@ import {
 
 const moduleDirectory = dirname(fileURLToPath(import.meta.url));
 const workspaceLgbtqdataRoot = resolve(moduleDirectory, "../../../..", "LGBTQdata");
-const legacyLgbtdataRoot = "/Users/jsbang/Developer/lgbtdata";
+const repoLocalLgbtdataRoot = resolve(moduleDirectory, "../../../lgbtdata");
+const legacyExternalLgbtdataRoot = "/Users/jsbang/Developer/lgbtdata";
+const topicDirectoryParts = ["medical_info", "topics"] as const;
 
-export const defaultLgbtdataRoot = hasTopicDirectory(workspaceLgbtqdataRoot)
-  ? workspaceLgbtqdataRoot
-  : legacyLgbtdataRoot;
+export const defaultLgbtdataRoot = resolveDefaultLgbtdataRoot();
 
 export type LoadLgbtdataTopicDocumentsOptions = {
   readonly rootPath?: string;
@@ -67,6 +67,27 @@ export type WriteLgbtdataPublicRagExportOptions = CreateLgbtdataPublicRagExportO
   readonly outputDirectory: string;
 };
 
+export function resolveDefaultLgbtdataRoot() {
+  const envRoot = process.env.LGBTDATA_ROOT?.trim();
+
+  if (envRoot !== undefined && envRoot.length > 0) {
+    return envRoot;
+  }
+
+  const candidateRoots = [
+    workspaceLgbtqdataRoot,
+    resolve(process.cwd(), "lgbtdata"),
+    repoLocalLgbtdataRoot,
+    legacyExternalLgbtdataRoot
+  ];
+
+  return (
+    candidateRoots.find((candidateRoot) =>
+      existsSync(join(candidateRoot, ...topicDirectoryParts))
+    ) ?? legacyExternalLgbtdataRoot
+  );
+}
+
 const defaultSmokeQueries: readonly LgbtdataRetrievalSmokeQuery[] = [
   {
     label: "수술 전 준비",
@@ -85,8 +106,8 @@ const defaultSmokeQueries: readonly LgbtdataRetrievalSmokeQuery[] = [
 export function loadLgbtdataTopicDocuments(
   options: LoadLgbtdataTopicDocumentsOptions = {}
 ): LgbtdataTopicLoadResult {
-  const rootPath = options.rootPath ?? defaultLgbtdataRoot;
-  const topicDirectory = join(rootPath, "medical_info", "topics");
+  const rootPath = options.rootPath ?? resolveDefaultLgbtdataRoot();
+  const topicDirectory = join(rootPath, ...topicDirectoryParts);
   const files = findMarkdownTopicFiles(topicDirectory);
 
   const documents = files.map((filePath) => {
@@ -183,5 +204,5 @@ function findMarkdownTopicFiles(topicDirectory: string): readonly string[] {
 }
 
 function hasTopicDirectory(rootPath: string): boolean {
-  return existsSync(join(rootPath, "medical_info", "topics"));
+  return existsSync(join(rootPath, ...topicDirectoryParts));
 }

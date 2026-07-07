@@ -34,8 +34,23 @@
 - [x] GitHub Pages Actions workflow 추가
 - [x] `rag.lgbtqplus.online` CNAME 생성 옵션 추가
 - [x] 첫 화면에 챗봇/RAG 다운로드 진입점 반영
+- [x] Gmail 연결 상태와 센터 메일 후보 검색 가능성을 확인한다.
+- [x] 센터 이메일 운영 계획 문서를 만든다.
+- [ ] 센터 대표 메일/별칭/라벨 기준을 확정한다.
+- [ ] Gmail 메일 분류 타입과 mock fixture를 설계한다.
+- [ ] 이메일 redaction helper와 안전 테스트를 추가한다.
+- [ ] 예약 문의를 Google Calendar 후보 시간 확인 흐름과 연결한다.
+- [x] landing/guide page 구현
+- [x] 로컬 checkout 안의 `lgbtdata/`를 기본 KB 경로 후보로 사용하도록 RAG loader와 챗봇 API 경로를 정리한다.
+- [x] `lgbtqplus.online`과 `www.lgbtqplus.online` 임시 Worker 연결을 확인한다.
+- [x] `rag.lgbtqplus.online`을 Cloudflare Worker route로 연결하고 저장 없는 RAG 데모를 공개한다.
+- [x] `lgbtqplus.online` 랜딩을 성소수자 의료지원 준비 페이지 문구로 전환한다.
+- [x] `lgbtqplus.online` 랜딩을 `medicalframe.ai` 계열의 좌측 사이드바/의료 히어로 이미지/카드형 디자인으로 정리한다.
+- [x] `lgbtqplus.online`과 `rag.lgbtqplus.online`에 긴급 연결 도움 창구 `jisong@medicalframe.ai`를 표시하고 119/응급실 고지를 함께 둔다.
+- [x] 지송공익재단 정식 출범 전 상태에 맞춰 `지송공익재단 준비위원회` 문구로 조정한다.
 - [ ] source registry 스키마 설계
 - [ ] crawler/importer 후보 조사
 - [ ] public guide page visual design 승인
 - [ ] topic browsing page 구현
-- [ ] landing/guide page 구현
+- [ ] `lgbtqplus.online` Worker 재배포 후 준비위원회 문구를 확인한다.
+- [ ] 공익법인 지정, 무료 의료지원 신청, 후원 모집 문구를 실제 법적/운영 체계 확정 후 갱신한다.
