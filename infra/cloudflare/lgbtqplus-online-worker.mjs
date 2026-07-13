@@ -111,7 +111,7 @@ const landingHtml = `<!doctype html>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow" />
-    <title>지송공익재단 준비위원회 | 성소수자 의료지원 준비</title>
+    <title>성소수자 의료지원 준비</title>
     <style>
       :root {
         color-scheme: light;
@@ -543,7 +543,7 @@ const landingHtml = `<!doctype html>
         </div>
         <section class="hero">
           <div>
-            <p class="eyebrow">지송공익재단 준비위원회</p>
+            <p class="eyebrow">성소수자 의료지원 준비</p>
             <h1>성소수자 의료지원<span class="title-break">준비</span></h1>
             <p class="lead">
               성소수자가 안전하게 의료 정보를 찾고, 필요한 지원으로 연결될 수 있도록 준비 중인
@@ -615,7 +615,7 @@ const ragHtml = `<!doctype html>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow" />
-    <title>의료정보 RAG 안내 도구 | 지송공익재단 준비위원회</title>
+    <title>의료정보 RAG 안내 도구</title>
     <style>
       :root {
         color-scheme: light;
@@ -934,7 +934,7 @@ const ragHtml = `<!doctype html>
     <main>
       <header>
         <div>
-          <a class="brand" href="https://lgbtqplus.online/">지송공익재단 준비위원회</a>
+          <a class="brand" href="https://lgbtqplus.online/">성소수자 의료지원 준비</a>
           <h1>의료정보 RAG 안내 도구</h1>
           <p class="summary">
             공개 자료에서 근거를 찾고, 문의 유형과 위험도를 표시하는 준비 단계의 안내 도구입니다.
