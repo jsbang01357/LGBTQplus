@@ -3,12 +3,12 @@ import { ChatClient } from "./ChatClient";
 
 export default function ChatPage() {
   return (
-    <main className="min-h-screen bg-slate-50 px-6 py-8 sm:px-10">
+    <main id="main" tabIndex={-1} className="min-h-screen bg-slate-50 px-6 py-8 sm:px-10">
       <section className="mx-auto max-w-6xl space-y-6">
         <header className="flex flex-col gap-4 border-b border-slate-200 pb-6 md:flex-row md:items-end md:justify-between">
           <div>
             <Link className="text-sm font-semibold text-violet" href="/">
-              gac-center-ai
+              lgbtq
             </Link>
             <h1 className="mt-3 text-3xl font-semibold text-ink sm:text-4xl">AI 안내 챗봇 데모</h1>
             <p className="mt-3 max-w-3xl text-sm leading-6 text-slate-700">
@@ -17,7 +17,7 @@ export default function ChatPage() {
             </p>
           </div>
           <div className="rounded-lg border border-slate-200 bg-white p-3 text-sm leading-6 text-slate-700">
-            의료적 불확실성은 센터/의료진 확인으로 연결합니다.
+            의료적 불확실성은 의료진 확인으로 연결합니다.
           </div>
         </header>
 

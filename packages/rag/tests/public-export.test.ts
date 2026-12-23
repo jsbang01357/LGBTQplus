@@ -1,7 +1,7 @@
 import { existsSync, mkdtempSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import type { KnowledgeDocument } from "@gac-center-ai/shared";
+import type { KnowledgeDocument } from "@lgbtq/shared";
 import { describe, expect, it } from "vitest";
 import {
   createPublicRagExportZip,
@@ -76,7 +76,7 @@ describe("public RAG export", () => {
   });
 
   it("writes JSONL export files", () => {
-    const outputDirectory = mkdtempSync(join(tmpdir(), "gac-public-rag-"));
+    const outputDirectory = mkdtempSync(join(tmpdir(), "lgbtq-public-rag-"));
     const ragPackage = createPublicRagExportPackage(documents, {
       generatedAt: "2026-06-27T00:00:00.000Z"
     });

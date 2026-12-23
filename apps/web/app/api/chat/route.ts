@@ -3,8 +3,8 @@ import {
   chunkKnowledgeDocuments,
   generateSafeAnswer,
   retrieveRelevantContext
-} from "@gac-center-ai/rag";
-import { loadLgbtdataTopicDocuments } from "@gac-center-ai/rag/lgbtdata";
+} from "@lgbtq/rag";
+import { loadLgbtdataTopicDocuments } from "@lgbtq/rag/lgbtdata";
 import { NextResponse } from "next/server";
 
 export const runtime = "nodejs";

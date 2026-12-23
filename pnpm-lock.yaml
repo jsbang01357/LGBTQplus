@@ -20,10 +20,10 @@ importers:
 
   apps/web:
     dependencies:
-      '@gac-center-ai/rag':
+      '@lgbtq/rag':
         specifier: workspace:*
         version: link:../../packages/rag
-      '@gac-center-ai/shared':
+      '@lgbtq/shared':
         specifier: workspace:*
         version: link:../../packages/shared
       next:
@@ -54,7 +54,7 @@ importers:
 
   packages/rag:
     dependencies:
-      '@gac-center-ai/shared':
+      '@lgbtq/shared':
         specifier: workspace:*
         version: link:../shared
       '@modelcontextprotocol/sdk':

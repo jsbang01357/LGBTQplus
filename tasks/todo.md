@@ -34,9 +34,6 @@
 - [x] GitHub Pages Actions workflow 추가
 - [x] `rag.lgbtqplus.online` CNAME 생성 옵션 추가
 - [x] 첫 화면에 챗봇/RAG 다운로드 진입점 반영
-- [x] Gmail 연결 상태와 센터 메일 후보 검색 가능성을 확인한다.
-- [x] 센터 이메일 운영 계획 문서를 만든다.
-- [ ] 센터 대표 메일/별칭/라벨 기준을 확정한다.
 - [ ] Gmail 메일 분류 타입과 mock fixture를 설계한다.
 - [ ] 이메일 redaction helper와 안전 테스트를 추가한다.
 - [ ] 예약 문의를 Google Calendar 후보 시간 확인 흐름과 연결한다.

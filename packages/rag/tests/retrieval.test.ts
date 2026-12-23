@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { KnowledgeDocument } from "@gac-center-ai/shared";
+import type { KnowledgeDocument } from "@lgbtq/shared";
 import {
   chunkKnowledgeDocuments,
   retrieveRelevantContext
@@ -35,7 +35,7 @@ const documents: readonly KnowledgeDocument[] = [
       {
         id: "red-flags",
         heading: "출혈과 발열",
-        body: "수술 후 출혈, 발열, 심한 통증은 일반 안내만으로 정상 여부를 판단하지 않습니다. 센터/의료진 확인이 필요합니다."
+        body: "수술 후 출혈, 발열, 심한 통증은 일반 안내만으로 정상 여부를 판단하지 않습니다. 의료진 확인이 필요합니다."
       },
       {
         id: "routine",

@@ -1,12 +1,12 @@
-import { getRagPackageStatus } from "@gac-center-ai/rag";
-import { medicalUncertaintyMessage } from "@gac-center-ai/shared";
+import { getRagPackageStatus } from "@lgbtq/rag";
+import { medicalUncertaintyMessage } from "@lgbtq/shared";
 import Link from "next/link";
 
 const status = getRagPackageStatus();
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-slate-50 px-6 py-8 sm:px-10">
+    <main id="main" tabIndex={-1} className="min-h-screen bg-slate-50 px-6 py-8 sm:px-10">
       <section className="mx-auto flex max-w-6xl flex-col gap-7">
         <header className="grid gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(320px,0.85fr)] lg:items-end">
           <div className="space-y-5">

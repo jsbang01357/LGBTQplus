@@ -1,5 +1,5 @@
 {
-  "name": "@gac-center-ai/rag",
+  "name": "@lgbtq/rag",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -28,7 +28,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@gac-center-ai/shared": "workspace:*",
+    "@lgbtq/shared": "workspace:*",
     "@modelcontextprotocol/sdk": "^1.29.0"
   },
   "devDependencies": {

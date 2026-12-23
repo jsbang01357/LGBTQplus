@@ -1,5 +1,5 @@
-import { createPublicRagExportZip } from "@gac-center-ai/rag";
-import { createLgbtdataPublicRagExportPackage, defaultLgbtdataRoot } from "@gac-center-ai/rag/lgbtdata";
+import { createPublicRagExportZip } from "@lgbtq/rag";
+import { createLgbtdataPublicRagExportPackage, defaultLgbtdataRoot } from "@lgbtq/rag/lgbtdata";
 
 export function createCurrentRagPackage() {
   const rootPath = process.env.LGBTDATA_ROOT ?? defaultLgbtdataRoot;

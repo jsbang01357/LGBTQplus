@@ -32,7 +32,7 @@ describe("shared domain contracts", () => {
   });
 
   it("uses the required medical uncertainty wording", () => {
-    expect(medicalUncertaintyMessage).toBe("센터/의료진 확인이 필요합니다");
+    expect(medicalUncertaintyMessage).toBe("의료진 확인이 필요합니다");
   });
 
   it("models inquiry logs without raw user messages", () => {

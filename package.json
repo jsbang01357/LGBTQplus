@@ -1,17 +1,17 @@
 {
-  "name": "gac-center-ai",
+  "name": "lgbtq",
   "version": "0.1.0",
   "private": true,
   "packageManager": "pnpm@10.33.2",
   "scripts": {
-    "dev": "pnpm --filter @gac-center-ai/web dev",
-    "build": "pnpm --filter @gac-center-ai/web build",
+    "dev": "pnpm --filter @lgbtq/web dev",
+    "build": "pnpm --filter @lgbtq/web build",
     "cloudflare:build": "node scripts/build-cloudflare-static.mjs",
     "lint": "node scripts/lint-safety.mjs",
     "pages:build": "node scripts/build-cloudflare-static.mjs",
-    "rag:export": "pnpm --filter @gac-center-ai/rag export:lgbtdata",
-    "rag:mcp": "pnpm --filter @gac-center-ai/rag mcp:lgbtdata",
-    "rag:smoke": "pnpm --filter @gac-center-ai/rag smoke:lgbtdata",
+    "rag:export": "pnpm --filter @lgbtq/rag export:lgbtdata",
+    "rag:mcp": "pnpm --filter @lgbtq/rag mcp:lgbtdata",
+    "rag:smoke": "pnpm --filter @lgbtq/rag smoke:lgbtdata",
     "typecheck": "pnpm -r --if-present typecheck",
     "test": "pnpm -r --if-present test"
   },

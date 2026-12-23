@@ -8,7 +8,7 @@ import {
 } from "../src/lgbtdata";
 
 function createFixtureRoot() {
-  const rootPath = mkdtempSync(join(tmpdir(), "gac-lgbtdata-"));
+  const rootPath = mkdtempSync(join(tmpdir(), "lgbtq-data-"));
   const topicDirectory = join(rootPath, "medical_info", "topics");
   mkdirSync(topicDirectory, { recursive: true });
 

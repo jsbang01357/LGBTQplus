@@ -1,4 +1,4 @@
-import type { KnowledgeChunk, KnowledgeDocument, LanguageCode } from "@gac-center-ai/shared";
+import type { KnowledgeChunk, KnowledgeDocument, LanguageCode } from "@lgbtq/shared";
 
 export type ChunkKnowledgeDocumentsOptions = {
   readonly maxChunkLength?: number;
@@ -18,7 +18,7 @@ export type RetrievalResult = {
 };
 
 export type RagPackageStatus = {
-  readonly packageName: "@gac-center-ai/rag";
+  readonly packageName: "@lgbtq/rag";
   readonly externalAiCallsEnabled: false;
   readonly retrievalImplemented: true;
   readonly message: string;
@@ -30,7 +30,7 @@ const defaultMinScore = 1;
 
 export function getRagPackageStatus(): RagPackageStatus {
   return {
-    packageName: "@gac-center-ai/rag",
+    packageName: "@lgbtq/rag",
     externalAiCallsEnabled: false,
     retrievalImplemented: true,
     message: "Deterministic chunking, keyword retrieval, and safe mock answer generation are available. No external AI calls are used."

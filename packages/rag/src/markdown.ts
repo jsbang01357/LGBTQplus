@@ -1,4 +1,4 @@
-import type { InquiryCategory, KnowledgeDocument, LanguageCode } from "@gac-center-ai/shared";
+import type { InquiryCategory, KnowledgeDocument, LanguageCode } from "@lgbtq/shared";
 
 export type MarkdownKnowledgeDocumentOptions = {
   readonly idPrefix?: string;

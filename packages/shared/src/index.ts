@@ -133,7 +133,7 @@ export type RedactionResult = {
   readonly matchedTypes: readonly string[];
 };
 
-export const medicalUncertaintyMessage = "센터/의료진 확인이 필요합니다";
+export const medicalUncertaintyMessage = "의료진 확인이 필요합니다";
 
 export function isLanguageCode(value: string): value is LanguageCode {
   return (languageCodes as readonly string[]).includes(value);

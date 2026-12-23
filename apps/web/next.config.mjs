@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  transpilePackages: ["@gac-center-ai/shared", "@gac-center-ai/rag"],
+  transpilePackages: ["@lgbtq/shared", "@lgbtq/rag"],
   webpack(config) {
     config.resolve.extensionAlias = {
       ...config.resolve.extensionAlias,

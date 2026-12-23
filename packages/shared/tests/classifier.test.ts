@@ -248,6 +248,6 @@ describe("inquiry classifier", () => {
       "normal_reassurance_ko",
       "no_care_needed_ko"
     ]);
-    expect(findForbiddenAnswerPatterns("센터/의료진 확인이 필요합니다")).toEqual([]);
+    expect(findForbiddenAnswerPatterns("의료진 확인이 필요합니다")).toEqual([]);
   });
 });
