@@ -94,11 +94,29 @@ function buildIndexHtml(ragManifest) {
         --line: #dbe3ea;
         --panel: #ffffff;
         --bg: #f8fafc;
-        --mint: #2f8f7d;
+        --mint: #0f766e;
       }
 
       * {
         box-sizing: border-box;
+      }
+
+      :focus-visible {
+        outline: 3px solid var(--mint);
+        outline-offset: 3px;
+      }
+
+      .skip {
+        position: fixed;
+        left: 12px;
+        top: -100px;
+        padding: 10px 16px;
+        background: var(--ink);
+        color: #fff;
+      }
+
+      .skip:focus {
+        top: 12px;
       }
 
       body {
@@ -253,7 +271,8 @@ function buildIndexHtml(ragManifest) {
     </style>
   </head>
   <body>
-    <main>
+    <a class="skip" href="#main">본문으로 건너뛰기</a>
+    <main id="main" tabindex="-1">
       <header>
         <div>
           <div class="eyebrow">trans medical knowledge base</div>

@@ -7,7 +7,7 @@ const config: Config = {
       colors: {
         ink: "#172026",
         violet: "#6457A6",
-        mint: "#68B7A3",
+        mint: "#0f766e",
         safety: "#B42318"
       }
     }

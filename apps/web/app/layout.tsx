@@ -13,7 +13,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ko">
-      <body>{children}</body>
+      <body>
+        <a className="j-skip" href="#main">본문으로 건너뛰기</a>
+        {children}
+      </body>
     </html>
   );
 }

@@ -3,7 +3,7 @@ import { ChatClient } from "./ChatClient";
 
 export default function ChatPage() {
   return (
-    <main className="min-h-screen bg-slate-50 px-6 py-8 sm:px-10">
+    <main id="main" tabIndex={-1} className="min-h-screen bg-slate-50 px-6 py-8 sm:px-10">
       <section className="mx-auto max-w-6xl space-y-6">
         <header className="flex flex-col gap-4 border-b border-slate-200 pb-6 md:flex-row md:items-end md:justify-between">
           <div>
