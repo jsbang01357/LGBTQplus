@@ -56,10 +56,10 @@ curl https://rag.lgbtqplus.online/api/status
 
 1. 로컬 개발 데모
 2. 별도 hosted chatbot page
-3. 병원 홈페이지 embed 후보
+3. 의료기관 홈페이지 embed 후보
 4. Mac mini 또는 Mac Studio local server 후보
 5. 향후 Google Cloud 배포 후보
-6. 병원 승인 infrastructure
+6. 승인된 기관 infrastructure
 
 ## 운영 전 필수 조건
 

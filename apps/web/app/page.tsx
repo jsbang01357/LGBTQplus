@@ -1,5 +1,5 @@
-import { getRagPackageStatus } from "@gac-center-ai/rag";
-import { medicalUncertaintyMessage } from "@gac-center-ai/shared";
+import { getRagPackageStatus } from "@lgbtq/rag";
+import { medicalUncertaintyMessage } from "@lgbtq/shared";
 import Link from "next/link";
 
 const status = getRagPackageStatus();

@@ -18,7 +18,7 @@ Be warm and playful, but stay technically honest. Cute is allowed; unsafe or vag
 
 ## Project
 
-This repository implements `gac-center-ai`, a 6-week MVP+ for a gender-affirming care center digital base and multilingual AI guide chatbot.
+This repository implements `lgbtq`, a 6-week MVP+ for a public gender-affirming care knowledge base and multilingual AI guide chatbot.
 
 The system is for demo, workflow improvement, and research-support planning. It is not a hospital production system.
 
@@ -45,7 +45,7 @@ The chatbot should:
 - classify risk level
 - escalate personal medical questions
 - escalate red-flag symptoms
-- say `센터/의료진 확인이 필요합니다` when medical uncertainty exists
+- say `의료진 확인이 필요합니다` when medical uncertainty exists
 
 ## Tech Stack
 

@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "gac-center-ai",
-  description: "Gender-affirming care center MVP+ demo scaffold"
+  title: "lgbtq",
+  description: "Gender-affirming care knowledge base MVP+ demo"
 };
 
 export default function RootLayout({

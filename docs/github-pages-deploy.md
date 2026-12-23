@@ -10,7 +10,7 @@ RAG 다운로드 전용 사이트는 GitHub Pages에 올리는 것이 가장 단
 MedicalFrame/lgbtqplus
 ```
 
-현재 로컬 remote는 `jsbang01357/gac-center-ai`이고, `MedicalFrame/lgbtqplus` repo는 아직 생성되지 않은 상태였다.
+현재 배포 저장소는 `jsbang01357/LGBTQplus`다.
 
 ## 배포 방식
 

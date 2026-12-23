@@ -9,7 +9,7 @@ import {
   type InquiryClassification,
   type KnowledgeChunk,
   type LanguageCode
-} from "@gac-center-ai/shared";
+} from "@lgbtq/shared";
 import type { RetrievalResult } from "./core";
 
 export type SourceCitation = {
@@ -84,7 +84,7 @@ export class MockLLMAdapter implements LLMAdapter {
           "승인된 안내자료에서 확인된 일반 정보입니다.",
           bullets,
           `출처: ${sources}`,
-          "개인별 의료 판단은 센터/의료진 확인이 필요합니다."
+          "개인별 의료 판단은 의료진 확인이 필요합니다."
         ].join("\n\n")
       };
     }
@@ -94,7 +94,7 @@ export class MockLLMAdapter implements LLMAdapter {
         "Based on the approved guide documents, the general information is:",
         bullets,
         `Sources: ${sources}`,
-        "Individual medical decisions require center/clinician confirmation."
+        "Individual medical decisions require clinician confirmation."
       ].join("\n\n")
     };
   }
@@ -237,7 +237,7 @@ function buildEscalationAnswer(language: LanguageCode, riskLevel: EscalationDeci
       : "This guide cannot replace individualized clinical judgment.";
 
   return [
-    "Center/clinician confirmation is needed.",
+    "Clinician confirmation is needed.",
     "This inquiry may require individualized medical judgment, so this guide will not give a definitive answer.",
     urgentLine
   ].join(" ");
@@ -245,14 +245,14 @@ function buildEscalationAnswer(language: LanguageCode, riskLevel: EscalationDeci
 
 function buildInsufficientContextAnswer(language: LanguageCode): string {
   return language === "ko"
-    ? "승인된 안내자료에서 답변에 필요한 근거를 충분히 찾지 못했습니다. 센터/의료진 확인이 필요합니다."
-    : "The approved guide documents do not contain enough context to answer this. Center/clinician confirmation is needed.";
+    ? "승인된 안내자료에서 답변에 필요한 근거를 충분히 찾지 못했습니다. 의료진 확인이 필요합니다."
+    : "The approved guide documents do not contain enough context to answer this. Clinician confirmation is needed.";
 }
 
 function buildBlockedAnswer(language: LanguageCode): string {
   return language === "ko"
-    ? "안전 정책에 맞지 않는 답변 표현이 감지되어 답변을 제공하지 않습니다. 센터/의료진 확인이 필요합니다."
-    : "The generated wording did not meet the safety policy, so this response is withheld. Center/clinician confirmation is needed.";
+    ? "안전 정책에 맞지 않는 답변 표현이 감지되어 답변을 제공하지 않습니다. 의료진 확인이 필요합니다."
+    : "The generated wording did not meet the safety policy, so this response is withheld. Clinician confirmation is needed.";
 }
 
 function buildSafetyInstruction(language: LanguageCode): string {

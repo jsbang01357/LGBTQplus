@@ -332,7 +332,7 @@ function buildIndexHtml(ragManifest) {
 
       <footer>
         개인 의료 판단이 필요한 질문은 이 패키지로 확정하지 않습니다.
-        의료적 불확실성이 있으면 센터/의료진 확인이 필요합니다.
+        의료적 불확실성이 있으면 의료진 확인이 필요합니다.
       </footer>
     </main>
   </body>

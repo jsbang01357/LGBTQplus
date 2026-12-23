@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import type { KnowledgeChunk, KnowledgeDocument } from "@gac-center-ai/shared";
+import type { KnowledgeChunk, KnowledgeDocument } from "@lgbtq/shared";
 import { chunkKnowledgeDocuments } from "./core.js";
 
 export const publicRagExportSchemaVersion = "gac-public-rag/v1" as const;

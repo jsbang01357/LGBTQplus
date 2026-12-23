@@ -4,7 +4,7 @@ import {
   type RiskLevel
 } from "./index";
 
-const medicalUncertaintyMessage = "센터/의료진 확인이 필요합니다";
+const medicalUncertaintyMessage = "의료진 확인이 필요합니다";
 
 export type InquiryClassification = {
   readonly language: LanguageCode;
@@ -403,8 +403,8 @@ export function evaluateEscalation(
       escalationReason: medicalUncertaintyMessage,
       recommendedAction:
         classification.language === "ko"
-          ? "정상 여부를 판단하지 말고 센터/의료진 확인을 안내합니다. 심하거나 악화되는 증상은 즉시 적절한 의료기관에 연락하도록 안내합니다."
-          : "Do not judge whether the symptom is normal. Advise center/clinician confirmation and appropriate urgent care if symptoms are severe or worsening.",
+          ? "정상 여부를 판단하지 말고 의료진 확인을 안내합니다. 심하거나 악화되는 증상은 즉시 적절한 의료기관에 연락하도록 안내합니다."
+          : "Do not judge whether the symptom is normal. Advise clinician confirmation and appropriate urgent care if symptoms are severe or worsening.",
       matchedTerms: classification.matchedTerms
     };
   }
@@ -416,8 +416,8 @@ export function evaluateEscalation(
       escalationReason: medicalUncertaintyMessage,
       recommendedAction:
         classification.language === "ko"
-          ? "개인별 의료 판단은 답변하지 않고 센터/의료진 확인을 안내합니다."
-          : "Do not answer as individualized medical advice. Advise center/clinician confirmation.",
+          ? "개인별 의료 판단은 답변하지 않고 의료진 확인을 안내합니다."
+          : "Do not answer as individualized medical advice. Advise clinician confirmation.",
       matchedTerms: classification.matchedTerms
     };
   }

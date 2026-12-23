@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { KnowledgeDocument } from "@gac-center-ai/shared";
+import type { KnowledgeDocument } from "@lgbtq/shared";
 import {
   MockLLMAdapter,
   chunkKnowledgeDocuments,
@@ -120,7 +120,7 @@ describe("safe answer generator", () => {
     expect(result.category).toBe("medication_question");
     expect(result.riskLevel).toBe("medium");
     expect(result.escalationRequired).toBe(true);
-    expect(result.answer).toContain("센터/의료진 확인이 필요합니다");
+    expect(result.answer).toContain("의료진 확인이 필요합니다");
   });
 
   it("escalates high-risk postoperative red flags", async () => {
@@ -151,6 +151,6 @@ describe("safe answer generator", () => {
       "normal_reassurance_en",
       "no_care_needed_en"
     ]);
-    expect(result.answer).toContain("Center/clinician confirmation is needed");
+    expect(result.answer).toContain("Clinician confirmation is needed");
   });
 });

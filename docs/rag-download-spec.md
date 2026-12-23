@@ -60,7 +60,7 @@ pnpm rag:mcp
 원본 경로를 명시하려면 첫 번째 인자로 root path를 넘기거나 `LGBTDATA_ROOT`를 지정한다.
 
 ```bash
-pnpm --filter @gac-center-ai/rag mcp:lgbtdata /path/to/LGBTQdata
+pnpm --filter @lgbtq/rag mcp:lgbtdata /path/to/LGBTQdata
 ```
 
 MCP resources:
@@ -86,7 +86,7 @@ MCP 클라이언트 설정 예시:
   "mcpServers": {
     "trans-medical-rag": {
       "command": "pnpm",
-      "args": ["--dir", "/Users/jsbang/Developer/LGBTQplus/gac-center-ai", "rag:mcp"]
+      "args": ["--dir", "/path/to/lgbtq", "rag:mcp"]
     }
   }
 }

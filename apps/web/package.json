@@ -1,5 +1,5 @@
 {
-  "name": "@gac-center-ai/web",
+  "name": "@lgbtq/web",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -9,8 +9,8 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@gac-center-ai/rag": "workspace:*",
-    "@gac-center-ai/shared": "workspace:*",
+    "@lgbtq/rag": "workspace:*",
+    "@lgbtq/shared": "workspace:*",
     "next": "^15.5.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
